@@ -1,0 +1,30 @@
+Cant find waypoint Sa7 Route P2
+Cant find waypoint Start Route WL1
+Cant find waypoint Windward Route WL1
+Cant find waypoint Start Route WL1
+Cant find waypoint Start Route WL2
+Cant find waypoint Windward Route WL2
+Cant find waypoint Start Route WL2
+Cant find waypoint Windward Route WL2
+Cant find waypoint Start Route WL2
+Cant find waypoint Start Route WLGate
+Cant find waypoint Windward Route WLGate
+Cant find waypoint Gate Route WLGate
+Cant find waypoint Windward Route WLGate
+Cant find waypoint Start Route WLGate
+Starting Logging
+Starting HTTP Server on port 80
+Starting Navigator
+*** gps module = UltimateGPS
+*** Using Ultimate GPS
+CMPS12 Version = 7 Bus Address 96
+Starting Compass
+ Not in map
+{Status=A, date=240426, vardirection=, description=Recommended Minimum Sequence C, type=$GNRMC, long=08747.1693, speed=0.04, longew=W, magvariation=, time=223706.217, latns=N, headingtrue=0.00, lat=4152.0449}
+240426 173706.217
+mypackage.hhmmss@12468c8
+mypackage.hhmmss@11435cb
+aDate 24 4 26
+xdate/xtime2026-04-24 17:37:06
+Fri 24 Apr 17:37:06 CDT 2026
+OS Command: date --set='2026-04-24 17:37:06' Exit code: 0

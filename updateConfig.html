@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="eng-US">
+ <head>
+  <title>Update Configuration</title>
+ <body>
+   Update Config
+   <br><br>
+   <form name="updateConfig" action="." method="post">
+    <Label for="configName">Select config entry</label>
+	<select name="configName" id="configName">
+  		%entries
+  	 </select>
+     <label for="value">Value</label>
+     <input name="value" type="text" value="" size="5">
+     <label for="submit">&nbsp;</label>
+     <input type="submit" id="updateConfig" value="UpdateConfig" name="formName">
+    </form>
+ </body>
+</html>
